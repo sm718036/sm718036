@@ -1,6 +1,6 @@
 # Muhammad Sheraz
 
-Infrastructure & Application Support Engineer with experience keeping production systems, servers, networks, and business applications running reliably. Currently expanding into broader DevSysOps engineering workflows-covering Linux administration, automation, containers, and infrastructure tooling—alongside active hands-on systems work.
+Infrastructure & Application Support Engineer with experience keeping production systems, servers, networks, and business applications running reliably. Currently expanding into broader DevSysOps engineering workflows covering Linux administration, automation, containers, and infrastructure tooling alongside active hands-on systems work.
 
 ## Core Areas
 * **Infrastructure & Systems:** Linux (RHEL and Ubuntu), Windows Server, Active Directory, VMware ESXi, RAID, data center operations, DNS, DHCP, and LAN/Wi-Fi troubleshooting.
